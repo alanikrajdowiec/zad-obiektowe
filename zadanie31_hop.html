@@ -1,0 +1,43 @@
+<html>
+<head>
+<script type="text/javascript">
+
+var pociag = {
+    nazwa: 'Express InterCity',
+    ile_wagonow: 8,
+    predkosc: 160,
+    stacja_docelowa: 'Warszawa Centralna',
+
+    pokaz: function() {
+        document.write('Pociąg: ' + this.nazwa + '<br>');
+        document.write('Liczba wagonów: ' + this.ile_wagonow + '<br>');
+        document.write('Prędkość: ' + this.predkosc + ' km/h<br>');
+        document.write('Stacja docelowa: ' + this.stacja_docelowa + '<br><br>');
+    }
+}
+
+pociag.pokaz();
+pociag.dlugosc = 250;
+
+pociag_pokaz_hoppe = function() {
+    document.write('Nowe pole - długość pociągu: ' + pociag.dlugosc + ' m<br><br>');
+}
+
+pociag_pokaz_hoppe();
+
+pociag_wyswietl_hoppe = function() {
+    document.write('Nazwa obiektu: pociag<br>');
+    document.write('Pola: nazwa, ile_wagonow, predkosc, stacja_docelowa, dlugosc<br>');
+    document.write('Metody: pokaz(), pociag_pokaz_hoppe(), pociag_wyswietl_hoppe()<br>');
+}
+
+pociag_wyswietl_hoppe();
+
+</script>
+</head>
+<body>
+<br>
+Programowanie obiektowe – alan hoppe<br>
+Obiekt: Pociąg<br>
+</body>
+</html>
